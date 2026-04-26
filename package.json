@@ -1,0 +1,23 @@
+{
+  "name": "m3-calidad-actividad-prueba-e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Karen-B05/M3-Calidad-Actividad-Prueba-E2E.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Karen-B05/M3-Calidad-Actividad-Prueba-E2E/issues"
+  },
+  "homepage": "https://github.com/Karen-B05/M3-Calidad-Actividad-Prueba-E2E#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "playwright-qase-reporter": "^2.3.0"
+  }
+}
